@@ -1,0 +1,17 @@
+{
+  "name": "here-template",
+  "version": "0.0.1",
+  "description": "A template for creating a new project",
+  "author": "Cleboost",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/here-template/cli.git"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  },
+  "files": [
+    "dist"
+  ]
+}
